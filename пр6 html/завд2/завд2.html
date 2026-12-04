@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="Блоки, розміри">
+    <meta name="description" content="Практична робота №6">
+    <meta name="author" content="Симутенко Марина">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична робота №6 - Завдання 2</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body style="width: 460px; background-color: Linen; font-family: Arial, sans-serif; margin: 20px auto;">
+
+    <h1 align="center">Розміщення блоків, керування розмірами</h1>
+
+    <!-- 1. Блок з фіксованими розмірами ширини -->
+    <h2>Блок з фіксованими розмірами ширини</h2>
+    <div style="background-color: #CCCCCC; width: 300px; margin: 20px; padding: 20px; border: 5px solid #255f9f;">
+        <p>
+            Блок з фіксованими розмірами — це HTML-елемент для якого задані чіткі значення ширини та/або висоти за допомогою CSS, зазвичай у пікселях (px). Такий блок не змінює свої розміри залежно від розміру вікна браузера або вмісту всередині.
+        </p>
+        <p>
+            <b>Ширина контенту складає 300px</b>
+        </p>
+        <p>
+            <b>Загальна ширина блоку &lt;div&gt; складає ширину контенту + рамка + відступи + поля</b>
+        </p>
+    </div>
+
+    <!-- 2. Блок з фіксованими розмірами висоти -->
+    <h2>Блок з фіксованими розмірами висоти</h2>
+    <div style="background-color: #CCCCCC; width: 300px; height: 260px; margin: 20px; padding: 20px; border: 5px solid #255f9f; overflow: auto;">
+        <p>
+            Блок з фіксованою висотою — це HTML-елемент, для якого в CSS задано конкретне значення властивості <code>height</code>, найчастіше у пікселях.
+        </p>
+        <p>
+            Особливості:<br>
+            Якщо контент не заповнює задану висоту — залишиться порожній простір.<br>
+            Якщо контент перевищує висоту — він може виходити за межі або обрізатись, якщо використати overflow.
+        </p>
+        <p>
+            <b>Висота контенту складає 260px</b>
+        </p>
+        <p>
+            <b>Загальна висота блоку &lt;div&gt; складає висоту контенту + рамка + відступи + поля</b>
+        </p>
+    </div>
+
+    <!-- 3. Блок з гнучкими розмірами -->
+    <h2>Блок з гнучкими розмірами</h2>
+    <div style="background-color: #CCCCCC; width: 80%; margin: 20px; padding: 20px; border: 5px solid #255f9f;">
+        <p>
+            Блок з гнучкими розмірами — це HTML-елемент, який автоматично змінює свої ширину та/або висоту в залежності від розміру екрана, батьківського елемента або вмісту. Такий підхід дає змогу створювати адаптивні, масштабовані інтерфейси.
+        </p>
+        <p>
+            Особливості:<br>
+            Відносні одиниці вимірювання: %, vw, vh, em, rem замість фіксованих px.<br>
+            Автоматичне підлаштування під доступний простір.
+        </p>
+        <p>
+            <b>Ширина контенту складає 80% відносно батьківського елемента</b>
+        </p>
+        <p>
+            <b>Загальна ширина блоку &lt;div&gt; складає ширину контенту + рамка + відступи + поля</b>
+        </p>
+    </div>
+
+    <!-- 4. Блок шириною 300px з використанням box-sizing: border-box -->
+    <h2>Блок шириною 300px з використанням box-sizing: border-box</h2>
+    <div style="background-color: #CCCCCC; width: 300px; margin: 20px; padding: 20px; border: 5px solid #255f9f; box-sizing: border-box;">
+        <p>
+            Використання властивості <code>box-sizing: border-box</code> дозволяє точно контролювати розміри елементів, оскільки ширина та висота блоку включають у себе значення <code>padding</code> і <code>border</code>.
+        </p>
+        <p>
+            <b>Ширина контенту + рамка + відступи + поля = 300px</b>
+        </p>
+        <p>
+            <b>Загальна ширина блоку &lt;div&gt; складає рівно 300px</b>
+        </p>
+    </div>
+
+    <hr style="height: 1px; background-color: #255f9f; border-width: 0px; margin-top: 30px;">
+    
+    <!-- Авторство -->
+    <p style="font-size: 10pt; text-align: center;">&copy; 2026 Симутенко Марина | КН-24, СТФК НУХТ | <time>10-10-2026</time></p>
+
+</body>
+</html>
